@@ -1,0 +1,74 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin-top: 20px;
+  background-color: #eef2f5;
+}
+
+.form-box {
+  width: 350px;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: #f5f5fa;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-box input[type="text"],
+.form-box select,
+.form-box textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 2px solid #ccc;
+  background-color: #ffffff;
+  border-radius: 5px;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.form-box input[type="text"]:focus,
+.form-box select:focus,
+.form-box textarea:focus {
+  border-color: #24a3ff;
+  outline: none;
+}
+
+.form-box label {
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.form-box input[type="radio"],
+.form-box input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+.form-box button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #24a3ff;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.form-box button:hover {
+  background-color: #006ccf;
+}
+
+.form-result {
+  display: none;
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #f5f5fa;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-box">
+      <form name="registrationForm" class="registrationForm">
+        <lable for="firstName">Ім’я</label>
+        <input
+          type="text"
+          id="firstName"
+          name="firstName"
+          required
+          placeholder="Ім’я"
+        /><br /><br />
+
+        <label for="lastName">Прізвище</label>
+        <input
+          type="text"
+          id="lastName"
+          name="lastName"
+          required
+          placeholder="Прізвище"
+        /><br /><br />
+
+        <label for="dob">Дата народження:</label>
+        <input
+          type="text"
+          id="dob"
+          name="dob"
+          placeholder="ДД.ММ.РРРР"
+          required
+        /><br /><br />
+
+        <label>Стать:</label>
+        <input type="radio" id="male" name="gender" value="M" required />
+        <label for="male">Чоловіча</label>
+        <input type="radio" id="female" name="gender" value="F" />
+        <label for="female">Жіноча</label><br /><br />
+
+        <label for="city">Місто:</label>
+        <select id="city" name="city" required>
+          <option value="" disabled selected></option>
+          <option value="KY">Київ</option>
+          <option value="LV">Львів</option>
+          <option value="ОDS">Одеса</option>
+          <option value="KHV">Харків</option>
+          <option value="DNP">Дніпро</option></select
+        ><br /><br />
+
+        <label for="address">Адреса:</label><br />
+        <textarea id="address" name="address" rows="3" cols="30"></textarea
+        ><br /><br />
+
+        <label>Мови, якими володіє:</label><br />
+        <input
+          type="checkbox"
+          id="ukrainian"
+          name="languages"
+          value="Українська"
+        />
+        <label for="ukrainian">Українська</label>
+        <input
+          type="checkbox"
+          id="english"
+          name="languages"
+          value="Англійська"
+        />
+        <label for="english">Англійська</label>
+        <input type="checkbox" id="german" name="languages" value="Німецька" />
+        <label for="german">Німецька</label>
+        <input type="checkbox" id="polish" name="languages" value="Польська" />
+        <label for="polish">Польська</label><br /><br />
+
+        <button type="submit">Зберегти</button>
+        
+      </form>
+      
+    </div>
+    <div class="form-result"></div>
+
+    </div>
+    
+    <script src="main.js"></script>
+  </body>
+</html>
